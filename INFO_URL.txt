@@ -1,0 +1,5 @@
+PLEASE USE THIS URL:
+http://localhost/mumet/index.php/auth
+
+The error DNS_PROBE_FINISHED_NXDOMAIN happened because 'mumet.test' was not set up on your computer.
+I have switched the app to use 'localhost' which is safer.
